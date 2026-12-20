@@ -275,3 +275,8 @@ footer{background:#0a0a0a;padding:64px 72px 28px}
   .fstrip{height:260px}
   .fstrip-second{display:none}
 }
+/* EVENING IOP CALLOUT */
+.new-pill{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;padding:8px 16px 8px 8px;border:1px solid rgba(26,155,141,0.55);border-radius:40px;background:rgba(14,114,104,0.18);color:#fff;text-decoration:none;font-size:14px;font-weight:500;transition:background 0.2s}
+.new-pill:hover{background:rgba(14,114,104,0.35)}
+.new-pill b{font-family:'Barlow Condensed',sans-serif;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;font-size:12px;background:var(--tl);color:#fff;padding:3px 10px;border-radius:40px}
+@media(max-width:600px){.new-pill{font-size:13px}.new-pill .start-note{display:none}}
